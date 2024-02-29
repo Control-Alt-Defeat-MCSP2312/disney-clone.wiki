@@ -12,7 +12,7 @@
 * List of technologies used in the project (e.g., React, PostgreSQL, Express).
 * Brief description of each technology and its role.
 
-[Details]
+[Link]
 
 ## Development Process
 
@@ -27,19 +27,19 @@
 
 Links to relevant documentation (e.g., API documentation, design mockups).
 
-[Details]
+[Link]
 
 ## Resources
 
 Helpful resources for team members (e.g., tutorials, articles).
 
-[Details]
+[Link]
 
 ## Communication
 
 Communication channels used by the team (e.g., Slack, email).
 
-[Details]
+[Link]
 
 Troubleshooting
 Common issues and solutions encountered during development.
@@ -49,8 +49,7 @@ Common issues and solutions encountered during development.
 
 Guidelines for contributing to the project (e.g., code review process).
 
-[Details]
-
+[Link]
 
 ***
 
