@@ -2,39 +2,39 @@ Disney Product Page Clone Project Wiki
 Overview
 Introduction: Brief description of the project and its goals.
 Team Structure: Overview of team members and their roles.
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#overview-details)
+[Details]
 
 Technologies Used
 List of technologies used in the project (e.g., React, PostgreSQL, Express).
 Brief description of each technology and its role.
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#technologies-used-details)
+[Details]
 
 Development Process
 Description of the development process (e.g., Agile, Scrum).
 Tools used for development (e.g., Postman, Fetch).
 Coding conventions and style guide.
 Version control practices.
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#development-process-details)
+[Details]
 
 Documentation
 Links to relevant documentation (e.g., API documentation, design mockups).
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#documentation-details)
+[Details]
 
 Resources
 Helpful resources for team members (e.g., tutorials, articles).
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#resources-details)
+[Details]
 
 Communication
 Communication channels used by the team (e.g., Slack, email).
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#communication-details)
+[Details]
 
 Troubleshooting
 Common issues and solutions encountered during development.
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#troubleshooting-details)
+[Details]
 
 Contributing
 Guidelines for contributing to the project (e.g., code review process).
-[Details](https://chat.openai.com/c/56464270-090d-406c-983f-b71d9271fa78#contributing-details)
+[Details]
 
 Overview Details
 Detailed project description.
