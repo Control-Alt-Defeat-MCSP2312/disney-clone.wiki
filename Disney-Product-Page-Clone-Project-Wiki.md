@@ -28,7 +28,7 @@ For the deployment of our database, we utilized [Render](https://render.com/), a
 * **Host:** dpg-cnh34cicn0vc73fd4v2g-a.oregon-postgres.render.com
 * **Database Name:** disney_clone
 
-The database is accessible via the following external connection URL: postgres://disney_clone_user:JvG7VnsuCU0eCHyZtrGWiGUPc2Okyqql@dpg-cnh34cicn0vc73fd4v2g-a.oregon-postgres.render.com/disney_clone
+The database is accessible via the following external connection URL: 'postgres://disney_clone_user:JvG7VnsuCU0eCHyZtrGWiGUPc2Okyqql@dpg-cnh34cicn0vc73fd4v2g-a.oregon-postgres.render.com/disney_clone'
 
 * Description of the development process (e.g., Agile, Scrum).
 * Tools used for development (e.g., Postman, FetchAPI).
