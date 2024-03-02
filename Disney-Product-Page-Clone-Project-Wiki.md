@@ -17,6 +17,11 @@
 
 ## Development Process
 
+* Description of the development process (e.g., Agile, Scrum).
+* Tools used for development (e.g., Postman, FetchAPI).
+* Coding conventions and style guide.
+* Version control practices.
+
 ## Deployment Details
 
 For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
@@ -24,7 +29,7 @@ For the deployment of our database, we utilized [Render](https://render.com/), a
 ### Establishing a connection with the database using a API in Next.js
 * npm install dependencies if you haven't already.
 * DATABASE_URL variable using the external connection string should be placed in .env file.
-* Inside of db/db.js, modify the following code as needed for pg pool creation
+* Inside of db/db.js, modify the following code as needed for pg pool creation.
 ```JavaScript
 import { config } from 'dotenv';
 import { Pool } from 'pg';
@@ -62,11 +67,6 @@ export default async function handler(req, res) {
 }
 ```
 * Finally run npm run dev and navigate to /api/{routename} to test db connection.
-
-* Description of the development process (e.g., Agile, Scrum).
-* Tools used for development (e.g., Postman, FetchAPI).
-* Coding conventions and style guide.
-* Version control practices.
 
 [Details]
 
