@@ -21,14 +21,37 @@
 
 For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
 
-### PostgreSQL Connection Details
+### Establishing a connection with the database using a API in Next.js
+* npm install dependencies if you haven't already.
+* DATABASE_URL variable using the external connection string should be placed in .env file.
+* Inside of db/db.js modify the following code as needed for pg pool creation
+```JavaScript
+import { config } from 'dotenv';
+import { Pool } from 'pg';
+config();
 
-* **Username:** disney_clone_user
-* **Password:** JvG7VnsuCU0eCHyZtrGWiGUPc2Okyqql
-* **Host:** dpg-cnh34cicn0vc73fd4v2g-a.oregon-postgres.render.com
-* **Database Name:** disney_clone
+const pool = new Pool({
+    connectionString: process.env.DATABASE_URL,
+    ssl: {
+        rejectUnauthorized: false,
+    }
+});
 
-The database is accessible via the following external connection URL: 'postgres://disney_clone_user:JvG7VnsuCU0eCHyZtrGWiGUPc2Okyqql@dpg-cnh34cicn0vc73fd4v2g-a.oregon-postgres.render.com/disney_clone'
+export async function query(sql, params = []) {
+    const client = await pool.connect();
+
+    try {
+        console.log('Connected to postgres database');
+        const res = await client.query(sql, params);
+        return res.rows;
+    } catch (err) {
+        console.error(err);
+    } finally {
+        // finally block is important to release the client from the pool so that it does not exhaust the resources of postgres. 
+        client.release();
+    }
+}
+```
 
 * Description of the development process (e.g., Agile, Scrum).
 * Tools used for development (e.g., Postman, FetchAPI).
