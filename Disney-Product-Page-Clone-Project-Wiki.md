@@ -23,9 +23,13 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
 
 ## Development Process
 
-* Description of the development process (e.g., Agile, Scrum).
-* Tools used for development (e.g., Postman, FetchAPI).
-* Coding conventions and style guide.
+## How to build a Next.js app
+* Install node:
+    - Download node to your system here: https://nodejs.org/en/download
+    - Create a Next.js App with CLI command: npx create-next-app my-next-app
+    - Navigate to the App directory with: cd my-next-app
+    - Run the dev server with: npm run dev
+
 ### Filing/Naming Conventions for Components, Pages (Routes), and API Endpoints in Next.js
 
 #### Components:
