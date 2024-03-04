@@ -27,18 +27,15 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
 * Install node:
     - Download node to your system here: https://nodejs.org/en/download
     - Create a Next.js App with CLI command: 
-    ```
-       JavaScript
+    ```JavaScript
        npx create-next-app my-next-app
     ```
     - Navigate to the App directory with: 
-    ```
-        JavaScript
+    ```JavaScript
         cd my-next-app
     ```
     - Run the dev server with: 
-    ```
-        JavaScript
+    ```JavaScript
         npm run dev
     ```
 
