@@ -43,6 +43,7 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
      - Then within that new subdirectory, create a page.js file. 
      - For example, if creating a dashboard page, create a 'dashboard' folder within the 'app' directory, and then create a page.js file inside it. In the following example '.tsx' naming is used but create with a '.js' file.
 
+<img src="https://nextjs.org/_next/image?url=%2Flearn%2Fdark%2Ffolders-to-url-segments.png&w=3840&q=75&dpl=dpl_7uN5hm5ManxexfA2rBqDFeGho3if" width="550" height="203">
 
 #### API Endpoints:
 * Naming:
