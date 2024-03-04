@@ -28,6 +28,13 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
 * Description of the development process (e.g., Agile, Scrum).
 * Tools used for development (e.g., Postman, FetchAPI).
 * Coding conventions and style guide.
+### Filing/Naming Conventions for Components and Routes in Next.js
+
+API Endpoints:
+API endpoint files are located within the 'pages/api' directory, located within the root directory. These files should be named in the way that they will be used when listed at the end of a URL when using the Fetch API. 
+
+For example, an endpoint that retrieves all items from an Items database table could be named 'item.js'. When using the Fetch API in a local environment, the URL would be 'http://localhost:3000/api/item.
+
 * Version control practices.
 
 ## Deployment Details
@@ -75,6 +82,8 @@ export default async function handler(req, res) {
 }
 ```
 * Finally run npm run dev and navigate to /api/{routename} to test db connection.
+
+
 
 [Details]
 
