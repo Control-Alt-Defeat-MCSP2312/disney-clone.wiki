@@ -50,14 +50,12 @@ export async function query(sql, params = []) {
     }
 }
 ```
-## Using the API Routes
+## Using API Routes
 
 ### API Route Example
 
 ```JavaScript
-// This line imports the query function from the db.js file located in the db directory. 
 // The query function is used to execute SQL queries against the database. 
-// By importing it, we can use this function in our API route to interact with the database
 import { query } from '../../db/db.js';
 
 // This is the API route to fetch all reviews from the database.
@@ -75,15 +73,14 @@ export default async function handler(req, res) {
 }
 ```
 
-### You can now use these API routes in your Next.js application or test them using a tool like Postman or cURL. For example, to fetch item:
+* You can now use these API routes in your Next.js application or test them using a tool like Postman or cURL. For example, to fetch item:
 ![Screenshot 2024-03-04 at 11 06 05 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/b77536b9-258f-4fc7-88ca-8998d8a1be9c)
 ![Screenshot 2024-03-04 at 11 11 33 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/62426ae5-316c-415d-b37d-c1c034f212d8)
 
-
-### fetch reviews
+* fetch reviews
 ![Screenshot 2024-03-04 at 11 15 09 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/680e90c8-2d70-4d4f-a710-a1df848044a4)
 ![Screenshot 2024-03-04 at 11 15 16 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/075022d9-eb32-42de-8c80-20879fc9eb15)
 
-### If you dont hit the DB ensure your files are inside its correct directory i.e, pages > api > files (item.js and reviews.js)
+* If you dont hit the DB ensure your files are inside its correct directory i.e, pages > api > files (item.js and reviews.js)
 <img width="173" alt="Screenshot 2024-03-04 at 11 16 59 AM" src="https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/dfbd2e9c-cd79-46e8-8e4a-790d0672cabf">
 
