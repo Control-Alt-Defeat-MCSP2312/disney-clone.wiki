@@ -74,10 +74,12 @@ export default async function handler(req, res) {
 ```
 
 * You can now use these API routes in your Next.js application or test them using a tool like Postman or cURL. For example, to fetch item:
+
 ![Screenshot 2024-03-04 at 11 06 05 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/b77536b9-258f-4fc7-88ca-8998d8a1be9c)
 ![Screenshot 2024-03-04 at 11 11 33 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/62426ae5-316c-415d-b37d-c1c034f212d8)
 
-* fetch reviews
+* fetch request:
+
 ![Screenshot 2024-03-04 at 11 15 09 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/680e90c8-2d70-4d4f-a710-a1df848044a4)
 ![Screenshot 2024-03-04 at 11 15 16 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/075022d9-eb32-42de-8c80-20879fc9eb15)
 
