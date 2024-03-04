@@ -8,8 +8,9 @@ First, we need to set up our database connection. We're using the pg library for
 
 <img width="184" alt="Screenshot 2024-03-04 at 10 14 30 AM" src="https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/208d9a2a-cbee-4526-8b44-63e50d40fe8e">
 
-# Create a file named _db.js_ in your db directory:
-# This database file will be the tool from which all queries will be made and passed to the client
+Create a file named _db.js_ in your db directory:
+
+This database file will be the tool from which all queries will be made and passed to the client
 
 ```
 // This line imports the config function from the dotenv library. 
