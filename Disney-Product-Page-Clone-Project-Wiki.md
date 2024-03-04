@@ -10,7 +10,7 @@
 ## Technologies Used
 
 * **Frontend Framework:** React
-* **Backend Framework:** Express
+* **Backend Framework:** Next JS
 * **Database:** PostgreSQL
 
 [Link]
