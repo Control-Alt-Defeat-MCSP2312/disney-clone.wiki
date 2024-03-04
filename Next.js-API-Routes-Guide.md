@@ -50,9 +50,11 @@ export async function query(sql, params = []) {
     }
 }
 ```
+## Using the API Routes
+
 ### API Route Example
 
-```
+```JavaScript
 // This line imports the query function from the db.js file located in the db directory. 
 // The query function is used to execute SQL queries against the database. 
 // By importing it, we can use this function in our API route to interact with the database
@@ -72,7 +74,7 @@ export default async function handler(req, res) {
     }
 }
 ```
-## Using the API Routes
+
 ### You can now use these API routes in your Next.js application or test them using a tool like Postman or cURL. For example, to fetch item:
 ![Screenshot 2024-03-04 at 11 06 05 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/b77536b9-258f-4fc7-88ca-8998d8a1be9c)
 ![Screenshot 2024-03-04 at 11 11 33 AM](https://github.com/Control-Alt-Defeat-MCSP2312/disney-clone/assets/44214154/62426ae5-316c-415d-b37d-c1c034f212d8)
