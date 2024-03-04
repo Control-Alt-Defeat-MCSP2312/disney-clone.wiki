@@ -1,5 +1,3 @@
-# Disney Product Page Clone Project Wiki
-
 ## Overview
 
 * Introduction: Brief description of the project and its goals.
