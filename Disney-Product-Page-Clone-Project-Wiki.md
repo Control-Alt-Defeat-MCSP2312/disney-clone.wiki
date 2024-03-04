@@ -39,10 +39,6 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
         npm run dev
     ```
 
-## Deployment Details
-
-For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
-
 ### Establishing a connection with the database using a API in Next.js
 * npm install dependencies if you haven't already.
 * DATABASE_URL variable using the external connection string should be placed in .env file.
@@ -85,7 +81,9 @@ export default async function handler(req, res) {
 ```
 * Finally run npm run dev and navigate to /api/{routename} to test db connection.
 
+## Deployment Details
 
+For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
 
 [Details]
 
