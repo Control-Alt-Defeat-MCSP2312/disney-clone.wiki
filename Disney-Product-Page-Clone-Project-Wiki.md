@@ -88,7 +88,7 @@ For the deployment of our database, we utilized [Render](https://render.com/), a
 [Details]
 
 ## Documentation
-[Set up Routes in Next JS]()
+[Set up Routes in Next JS](Next.js-API-Routes-Guide) 
 
 ### Filing/Naming Conventions for Components, Pages (Routes), and API Endpoints in Next.js
 
