@@ -11,7 +11,7 @@ This guide will show you how to create and use API routes in a Next.js applicati
 
 * Create a file named _db.js_ in your db directory. This database file will be the tool from which all queries will be made and passed to the client
 
-```
+```JavaScript
 // This line imports the config function from the dotenv library. 
 // The config function is used to load the environment variables from the .env file into the process.env object 
 // making them accessible throughout the application
