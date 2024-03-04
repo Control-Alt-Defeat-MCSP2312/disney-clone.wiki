@@ -23,7 +23,7 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
 
 ## Development Process
 
-## How to build a Next.js app
+### How to build a Next.js app
 * Install node:
     - Download node to your system here: https://nodejs.org/en/download
     - Create a Next.js App with CLI command: npx create-next-app my-next-app
