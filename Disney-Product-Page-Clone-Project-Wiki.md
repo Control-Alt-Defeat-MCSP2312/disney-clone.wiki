@@ -3,7 +3,7 @@
 * Introduction: Brief description of the project and its goals.
 * Team Structure: Overview of team members and their roles.
 
-[Link]
+[Link](url)
 
 ## Technologies Used
 
@@ -11,7 +11,7 @@
 * **Backend Framework:** Next JS
 * **Database:** PostgreSQL
 
-[Link]
+[Link](url)
 ## Why we chose Next.js vs Express
 Next.js offers a powerful and feature-rich framework for building modern web applications, with a focus on performance, developer experience, and scalability. While Express is a great choice for building server-side applications and APIs, Next.js provides additional benefits that make it particularly well-suited for building dynamic, SEO-friendly web applications and websites.
  
@@ -85,9 +85,10 @@ export default async function handler(req, res) {
 
 For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
 
-[Details]
+[text](url)
 
-## Documentation
+### Documentation
+#### The link below has a mini guide on how to use and set up routes using Next JS
 [Set up Routes in Next JS](Next.js-API-Routes-Guide) 
 
 ### Filing/Naming Conventions for Components, Pages (Routes), and API Endpoints in Next.js
