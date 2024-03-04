@@ -50,11 +50,10 @@ export async function query(sql, params = []) {
     }
 }
 ```
-## Reviews Route
-### Create a file named review.js in your _pages/api_ directory:
+### API Route Example
 
 ```
-\\// This line imports the query function from the db.js file located in the db directory. 
+// This line imports the query function from the db.js file located in the db directory. 
 // The query function is used to execute SQL queries against the database. 
 // By importing it, we can use this function in our API route to interact with the database
 import { query } from '../../db/db.js';
