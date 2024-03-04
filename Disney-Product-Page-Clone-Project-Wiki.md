@@ -28,12 +28,25 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
 * Description of the development process (e.g., Agile, Scrum).
 * Tools used for development (e.g., Postman, FetchAPI).
 * Coding conventions and style guide.
-### Filing/Naming Conventions for Components and Routes in Next.js
+### Filing/Naming Conventions for Components, Pages (Routes), and API Endpoints in Next.js
+
+Components:
+Naming:
+Components should be named using PascalCase (camelCase with the first letter capitalized.
+For example: Header.js, LoginForm.js, ProductCard.js
+Filing: Components are organized in the ./app/components directory.
+
+Pages (Routes):
+Naming: 
+When creating new pages for a web application, a new subdirectory should be created within the 'app' directory that is named how it will be used at the end of the URL. Then within that subdirectory, create a page.js file. For example, if creating a dashboard page, create a 'dashboard' folder within the 'app' directory, and then create a page.js file inside it. In the following example '.tsx' naming is used but create with a '.js' file.
+
 
 API Endpoints:
-API endpoint files are located within the 'pages/api' directory, located within the root directory. These files should be named in the way that they will be used when listed at the end of a URL when using the Fetch API. 
+Naming:
+API endpoint files should be named how they will be used when utilizing the Fetch API to make a database query. For example, if naming an API endpoint file 'item.js' that allows a querying all the data from the Items database table, the Fetch API should be used with the URL 'http://localhost:3000/api/item' if being used in a local development environment.
 
-For example, an endpoint that retrieves all items from an Items database table could be named 'item.js'. When using the Fetch API in a local environment, the URL would be 'http://localhost:3000/api/item.
+Filing:
+API endpoint files are located within the 'pages/api' directory, located within the root directory. 
 
 * Version control practices.
 
