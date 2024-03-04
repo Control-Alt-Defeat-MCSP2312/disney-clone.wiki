@@ -1,6 +1,6 @@
 ## Overview 
 
-### This guide will show you how to create and use API routes in a Next.js application. We'll use two examples: reviews and items, which interact with a PostgreSQL database.
+This guide will show you how to create and use API routes in a Next.js application. We'll use two examples: reviews and items, which interact with a PostgreSQL database.
 
 ## Setting Up the Database Connection
 
