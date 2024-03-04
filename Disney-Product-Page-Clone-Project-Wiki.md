@@ -30,8 +30,14 @@ Here are a few reasons why using Next.js can be advantageous compared to using E
 ```JavaScript
 npx create-next-app my-next-app
 ```
-    - Navigate to the App directory with: cd my-next-app
-    - Run the dev server with: npm run dev
+    - Navigate to the App directory with: 
+```JavaScript
+cd my-next-app
+```
+    - Run the dev server with: 
+```JavaScript
+npm run dev
+```
 
 ### Filing/Naming Conventions for Components, Pages (Routes), and API Endpoints in Next.js
 
