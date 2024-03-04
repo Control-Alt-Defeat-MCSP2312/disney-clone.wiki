@@ -12,7 +12,7 @@
 * **Database:** PostgreSQL
 
 [Link]
-## Why we chose Next.JS vs Express.Js
+## Why we chose Next.js vs Express.js
 Next.js offers a powerful and feature-rich framework for building modern web applications, with a focus on performance, developer experience, and scalability. While Express is a great choice for building server-side applications and APIs, Next.js provides additional benefits that make it particularly well-suited for building dynamic, SEO-friendly web applications and websites.
  
 Here are a few reasons why using Next.js can be advantageous compared to using Express:
