@@ -82,8 +82,6 @@ export default async function handler(req, res) {
 
 For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
 
-[text](url)
-
 ### Documentation
 #### The link below has a mini guide on how to use and set up routes using Next JS
 [Set up Routes in Next JS](Next.js-API-Routes-Guide) 
@@ -119,13 +117,9 @@ For the deployment of our database, we utilized [Render](https://render.com/), a
 
 Helpful resources for team members (e.g., tutorials, articles).
 
-[Link]
-
 ## Communication
 
 Communication channels used by the team (e.g., Slack, email).
-
-[Link]
 
 Troubleshooting
 Common issues and solutions encountered during development.
@@ -134,8 +128,6 @@ Common issues and solutions encountered during development.
 ## Contributing
 
 Guidelines for contributing to the project (e.g., code review process).
-
-[Link]
 
 ***
 
