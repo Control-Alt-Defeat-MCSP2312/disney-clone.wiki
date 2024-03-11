@@ -3,15 +3,12 @@
 * Introduction: Brief description of the project and its goals.
 * Team Structure: Overview of team members and their roles.
 
-[Link](url)
-
 ## Technologies Used
 
 * **Frontend Framework:** React
 * **Backend Framework:** Next JS
 * **Database:** PostgreSQL
 
-[Link](url)
 ## Why we chose Next.js vs Express
 Next.js offers a powerful and feature-rich framework for building modern web applications, with a focus on performance, developer experience, and scalability. While Express is a great choice for building server-side applications and APIs, Next.js provides additional benefits that make it particularly well-suited for building dynamic, SEO-friendly web applications and websites.
  
