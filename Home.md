@@ -1,7 +1,12 @@
 ## Overview
 
-* Introduction: Brief description of the project and its goals.
-* Team Structure: Overview of team members and their roles.
+* This project aims to create a 1-to-1 clone of a Disney website's item details page, focusing on design accuracy and functionality replication
+* Team Structure:
+* Daniel Grady
+* Matt Harlow
+* Giselle Ross
+* Ruben Flores
+* Yersson Ceballos
 
 ## Technologies Used
 
