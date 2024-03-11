@@ -88,9 +88,12 @@ export default async function handler(req, res) {
 
 For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
 
-### Documentation
+## Documentation
 #### The link below has a mini guide on how to use and set up routes using Next JS
 [Set up Routes in Next JS](Next.js-API-Routes-Guide) 
+
+#### Carousel code
+[react-multi-carousel](https://www.npmjs.com/package/react-multi-carousel)
 
 ### Filing/Naming Conventions for Components, Pages (Routes), and API Endpoints in Next.js
 
