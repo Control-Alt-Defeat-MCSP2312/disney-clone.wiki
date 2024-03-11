@@ -1,7 +1,8 @@
 ## Overview
 
-* This project aims to create a 1-to-1 clone of a Disney website's item details page, focusing on design accuracy and functionality replication
-* Team Structure:
+This project aims to create a 1-to-1 clone of a Disney website's item details page, focusing on design accuracy and functionality replication
+
+Engineer Team:
 * Daniel Grady
 * Matt Harlow
 * Giselle Ross
